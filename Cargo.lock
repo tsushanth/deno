@@ -2240,8 +2240,7 @@ dependencies = [
 [[package]]
 name = "deno_doc"
 version = "0.199.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "638edca809f05908e5725d60c2700c92a6cc2d39a57f0b536008001d1050a16b"
+source = "git+https://github.com/denoland/deno_doc.git?rev=2ee94a82082426d02acf275381b52136a828364b#2ee94a82082426d02acf275381b52136a828364b"
 dependencies = [
  "anyhow",
  "cfg-if",
